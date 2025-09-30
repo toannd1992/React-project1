@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+.products__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.items {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px;
+  border: 1px solid rgba(0, 0, 0, 0);
+  &:hover {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+  }
+}
+.items__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.items h2 {
+  font-size: 16px;
+  margin: 0;
+}
+.items p,
+span {
+  margin: 0;
+}
+.items p span {
+  color: red;
+  font-weight: 500;
+}
+.overlay {
+  position: fixed;
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(177, 172, 172, 0.7);
+  display: none;
+}
+.overlay--active {
+  display: block;
+}
+.modal,
+.editModal,
+.deleteItem {
+  position: fixed;
+  /* position: absolute; */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* width: 70%; */
+  min-width: 350px;
+  /* margin: 0 auto; */
+  display: flex;
+  padding: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  flex-direction: column;
+  align-items: center;
+  display: none;
+  & select,
+  textarea {
+    width: 100%;
+  }
+}
+
+.button-delete {
+  width: 100%;
+  display: flex;
+  margin-top: 20px;
+  justify-content: space-around;
+}
+.modal--active,
+.editModal--active,
+.deleteItem--active {
+  display: flex;
+}
